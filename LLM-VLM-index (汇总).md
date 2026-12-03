@@ -2,7 +2,7 @@
 <a id="llm"></a>
 <h1 align="center">Open-Source LLMs（开源）</h1>
 <p align="center">
-  <img alt="Updated" src="https://img.shields.io/badge/Updated-2026.09-blue">
+  <img alt="Updated" src="https://img.shields.io/badge/Updated-2026.12-blue">
   <img alt="Scope" src="https://img.shields.io/badge/Scope-LLM-forestgreen">
 </p>
 
@@ -97,13 +97,16 @@
 <a id="multimodal"></a>
 <h1 align="center">Open-Source VLMs, MLLMs, World Models & Embodied AI Models（开源）</h1>
 <p align="center">
-  <img alt="Updated" src="https://img.shields.io/badge/Updated-2026.08-blue">
+  <img alt="Updated" src="https://img.shields.io/badge/Updated-2026.12-blue">
   <img alt="Scope" src="https://img.shields.io/badge/Scope-VLM%20%7C%20MLLM%20%7C%20World%20Models%20%7C%20Embodied%20AI-forestgreen">
 </p>
 
 
 | Name（模型名）        | Organization (机构)     | Date    | Paper                                                    | Code                                                                                                                        | Config                                                                                                |
 | -------------------- | -------------------- | ------- | -------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| **WeMM-Ecom**     | Tencent(腾讯)   | 2026.11 | 📕[PDF](https://arxiv.org/pdf/2611.30662)                | 📁[Code](https://github.com/Tencent/WeMM-Ecom)                       | ⚙️[Config & Models](https://huggingface.co/collections/tencent/wemm-ecom)    |
+| **Xiaomi-Lens-0**     | Xiaomi(小米)   | 2026.10 | 📕[PDF](https://arxiv.org/pdf/2610.23279)                | 📁[Code](https://github.com/xiaomi-research/xiaomi-lens-0)                       | ⚙️[Config & Models](https://huggingface.co/xiaomi-research/xiaomi-lens-0/tree/main))    |
+| **Rho**     | Microsoft | 2026.09       |  📕[PDF](https://arxiv.org/pdf/2609.38164)     | 📁[Code](https://github.com/microsoft/rhobotics)                     | ⚙️[Config & Models](https://huggingface.co/collections/microsoft/rho)                       |
 | **InternVLA-A1.5**     | Shanghai AI Lab   | 2026.07 | 📕[PDF](https://arxiv.org/pdf/2607.04988)                | 📁[Code](https://github.com/InternRobotics/InternVLA-A-series)                       | ⚙️[Config & Models](https://huggingface.co/InternRobotics/InternVLA-A1.5-base/blob/main/config.json)    |
 | **Xiaomi-Robotics-0**     | Xiaomi(小米)     | 2026.07 | 🌍[Blog](https://robotics.xiaomi.com/xiaomi-robotics-0.html)     | 📁[Code](https://github.com/XiaomiRobotics/Xiaomi-Robotics-0)                     | ⚙️[Config & Models](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U0/blob/main/config.json)                       |
 | **Lance**           | ByteDance-Seed(字节跳动) | 2026.05 |  📕[PDF](https://arxiv.org/abs/2605.18678)             | 📁[Code](https://github.com/bytedance/Lance)                                                 | ⚙️[Config & Models](https://huggingface.co/bytedance-research/Lance/blob/main/config.json)          |
